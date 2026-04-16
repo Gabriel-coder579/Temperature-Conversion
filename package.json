@@ -1,0 +1,24 @@
+{
+  "name": "primary",
+  "version": "1.0.0",
+  "description": "Hey there! This is my little temperature conversion app that I built to help with quick conversions between Celsius and Fahrenheit. It's super simple and works right in your web browser.",
+  "main": "script.js",
+  "scripts": {
+    "dev": "npx serve .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Gabriel-coder579/Temperature-Conversion.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Gabriel-coder579/Temperature-Conversion/issues"
+  },
+  "homepage": "https://github.com/Gabriel-coder579/Temperature-Conversion#readme",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}
